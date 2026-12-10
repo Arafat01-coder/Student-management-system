@@ -1,7 +1,8 @@
 # Student Features
 
-- Feature: Student Profile Information
-- Student ID: 2026-001
-- Name: John Smith
-- Department: Computer Science
-- Status: Implemented
+* Feature: Student Profile Information
+* Student ID: 22-47910-2
+* Name: Md Arafat Rahman
+* Department: CSE
+* Status: Implemented
+
